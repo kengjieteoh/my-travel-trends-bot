@@ -7,28 +7,53 @@
   "topActivity": "Island hopping",
   "domestic": [
     {
-      "destination": "Langkawi",
-      "state": "Kedah",
-      "category": "beach",
+      "destination": "Genting Highlands",
+      "state": "Pahang",
+      "category": "theme park",
       "peak": [
         1,
         2,
         3,
+        5,
+        6,
+        7,
+        8,
         11,
         12
       ],
       "offpeak": [
+        4,
+        9,
+        10
+      ],
+      "score": 83,
+      "change": 23,
+      "volume": 83,
+      "reason": "Seasonal peak — popular theme park destination"
+    },
+    {
+      "destination": "Melaka",
+      "state": "Melaka",
+      "category": "heritage",
+      "peak": [
+        1,
+        2,
+        3,
+        4,
         5,
         6,
         7,
         8,
         9,
-        10
+        10,
+        11,
+        12
       ],
-      "score": 87,
-      "change": 8,
-      "volume": 87,
-      "reason": "Seasonal peak — popular beach destination"
+      "offpeak": [],
+      "score": 80,
+      "change": 37,
+      "volume": 80,
+      "reason": "Seasonal peak — popular heritage destination"
     },
     {
       "destination": "Johor Bahru",
@@ -49,35 +74,10 @@
         12
       ],
       "offpeak": [],
-      "score": 85,
-      "change": 39,
-      "volume": 85,
+      "score": 78,
+      "change": 30,
+      "volume": 78,
       "reason": "Seasonal peak — popular city destination"
-    },
-    {
-      "destination": "Genting Highlands",
-      "state": "Pahang",
-      "category": "theme park",
-      "peak": [
-        1,
-        2,
-        3,
-        5,
-        6,
-        7,
-        8,
-        11,
-        12
-      ],
-      "offpeak": [
-        4,
-        9,
-        10
-      ],
-      "score": 85,
-      "change": 37,
-      "volume": 85,
-      "reason": "Seasonal peak — popular theme park destination"
     },
     {
       "destination": "Penang",
@@ -98,9 +98,9 @@
         12
       ],
       "offpeak": [],
-      "score": 78,
-      "change": 23,
-      "volume": 78,
+      "score": 76,
+      "change": 29,
+      "volume": 76,
       "reason": "Seasonal peak — popular city destination"
     },
     {
@@ -122,39 +122,13 @@
         12
       ],
       "offpeak": [],
-      "score": 74,
+      "score": 73,
       "change": -1,
-      "volume": 74,
+      "volume": 73,
       "reason": "Seasonal peak — popular nature destination"
     }
   ],
   "international": [
-    {
-      "destination": "Osaka",
-      "country": "Japan",
-      "countryCode": "JP",
-      "category": "city",
-      "peak": [
-        3,
-        4,
-        5,
-        9,
-        10,
-        11
-      ],
-      "offpeak": [
-        1,
-        2,
-        6,
-        7,
-        8,
-        12
-      ],
-      "score": 89,
-      "change": 1,
-      "volume": 89,
-      "reason": "Trending — popular city destination"
-    },
     {
       "destination": "Tokyo",
       "country": "Japan",
@@ -176,9 +150,61 @@
         8,
         12
       ],
-      "score": 88,
-      "change": 30,
-      "volume": 88,
+      "score": 86,
+      "change": -1,
+      "volume": 86,
+      "reason": "Trending — popular city destination"
+    },
+    {
+      "destination": "Phuket",
+      "country": "Thailand",
+      "countryCode": "TH",
+      "category": "beach",
+      "peak": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "offpeak": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "score": 83,
+      "change": -5,
+      "volume": 83,
+      "reason": "Trending — popular beach destination"
+    },
+    {
+      "destination": "Seoul",
+      "country": "South Korea",
+      "countryCode": "KR",
+      "category": "city",
+      "peak": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11
+      ],
+      "offpeak": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        12
+      ],
+      "score": 79,
+      "change": 19,
+      "volume": 79,
       "reason": "Trending — popular city destination"
     },
     {
@@ -202,36 +228,10 @@
         8,
         12
       ],
-      "score": 86,
-      "change": -4,
-      "volume": 86,
+      "score": 78,
+      "change": 8,
+      "volume": 78,
       "reason": "Trending — popular culture destination"
-    },
-    {
-      "destination": "Seoul",
-      "country": "South Korea",
-      "countryCode": "KR",
-      "category": "city",
-      "peak": [
-        3,
-        4,
-        5,
-        9,
-        10,
-        11
-      ],
-      "offpeak": [
-        1,
-        2,
-        6,
-        7,
-        8,
-        12
-      ],
-      "score": 84,
-      "change": 0,
-      "volume": 84,
-      "reason": "Trending — popular city destination"
     },
     {
       "destination": "Dubai",
@@ -254,9 +254,9 @@
         8,
         9
       ],
-      "score": 81,
-      "change": -2,
-      "volume": 81,
+      "score": 78,
+      "change": -9,
+      "volume": 78,
       "reason": "Trending — popular city destination"
     }
   ],
@@ -272,8 +272,8 @@
         12
       ],
       "score": 80,
-      "change": 37,
-      "volume": 84
+      "change": 18,
+      "volume": 78
     },
     {
       "name": "Penang food walk",
@@ -293,8 +293,8 @@
         12
       ],
       "score": 80,
-      "change": 34,
-      "volume": 86
+      "change": 36,
+      "volume": 78
     },
     {
       "name": "Firefly river cruise",
@@ -314,8 +314,8 @@
         12
       ],
       "score": 80,
-      "change": 27,
-      "volume": 65
+      "change": 33,
+      "volume": 88
     }
   ],
   "internationalActivities": [
@@ -334,8 +334,8 @@
         12
       ],
       "score": 80,
-      "change": 22,
-      "volume": 73
+      "change": 28,
+      "volume": 76
     },
     {
       "name": "Phi Phi Island day trip",
@@ -349,8 +349,8 @@
         4
       ],
       "score": 80,
-      "change": 27,
-      "volume": 65
+      "change": 12,
+      "volume": 52
     },
     {
       "name": "Tokyo DisneySea",
@@ -364,8 +364,8 @@
         11
       ],
       "score": 80,
-      "change": 38,
-      "volume": 72
+      "change": 41,
+      "volume": 65
     }
   ],
   "domCategories": {
@@ -411,7 +411,7 @@
     }
   ],
   "dataSource": "calendar",
-  "weekLabel": "9 Nov 2026 – 15 Nov 2026",
+  "weekLabel": "16 Nov 2026 – 22 Nov 2026",
   "upcomingEvents": [
     {
       "name": "Year-end break",
@@ -419,7 +419,7 @@
       "end": "2026-12-31",
       "group": "B",
       "kind": "school_break",
-      "daysAway": 19
+      "daysAway": 12
     }
   ],
   "companyData": {
@@ -430,82 +430,82 @@
         "byNetSales": [
           {
             "name": "VN",
-            "value": 576,
-            "change": 0.195273546
+            "value": 784,
+            "change": 0.158786642
           },
           {
             "name": "KR",
-            "value": 399,
-            "change": -0.093985379
+            "value": 554,
+            "change": -0.08471277
           },
           {
             "name": "SG",
-            "value": 379,
-            "change": -0.066669959
+            "value": 553,
+            "change": 0.023690508
           },
           {
             "name": "TH",
-            "value": 270,
-            "change": 0.576401812
+            "value": 384,
+            "change": 0.46921005
           },
           {
             "name": "HK",
-            "value": 246,
-            "change": 0.215309974
+            "value": 350,
+            "change": 0.247816921
           }
         ],
         "byNetBooking": [
           {
-            "name": "FR",
-            "value": 914,
-            "change": 0.831663327
-          },
-          {
-            "name": "RoEU",
-            "value": 866,
-            "change": -0.395251397
-          },
-          {
             "name": "UK",
-            "value": 615,
-            "change": 0.302966102
+            "value": 829,
+            "change": 0.252265861
           },
           {
             "name": "PH",
-            "value": 566,
-            "change": 0.292237443
+            "value": 818,
+            "change": 0.3088
           },
           {
             "name": "RoW",
-            "value": 436,
-            "change": -0.262267343
+            "value": 611,
+            "change": -0.350690755
+          },
+          {
+            "name": "US",
+            "value": 376,
+            "change": -0.145454545
+          },
+          {
+            "name": "CH",
+            "value": 349,
+            "change": -0.203196347
           }
         ],
         "byActivitySession": [
           {
             "name": "JP",
-            "value": 462,
-            "change": 0.111057216
+            "value": 647,
+            "change": 0.075375984
           },
           {
             "name": "CN",
-            "value": 264,
-            "change": 0.307877039
+            "value": 372,
+            "change": 0.22551877
           },
           {
             "name": "VN",
-            "value": 153,
-            "change": 0.033785599
+            "value": 222,
+            "change": 0.035550935
           },
           {
-            "name": "KR",
-            "value": 118,
-            "change": -0.042404451
+            "name": "TH",
+            "value": 169,
+            "change": 0.244754113
           },
           {
             "name": "SG",
-            "value": 118,
-            "change": 0.054309021
+            "value": 167,
+            "change": 0.07685589
           }
         ]
       }
@@ -517,94 +517,94 @@
         "byNetSales": [
           {
             "name": "VN",
-            "value": 576,
-            "change": 0.195273546
+            "value": 784,
+            "change": 0.158786642
           },
           {
             "name": "KR",
-            "value": 399,
-            "change": -0.093985379
+            "value": 554,
+            "change": -0.08471277
           },
           {
             "name": "SG",
-            "value": 379,
-            "change": -0.066669959
+            "value": 553,
+            "change": 0.023690508
           },
           {
             "name": "TH",
-            "value": 270,
-            "change": 0.576401812
+            "value": 384,
+            "change": 0.46921005
           },
           {
             "name": "HK",
-            "value": 246,
-            "change": 0.215309974
+            "value": 350,
+            "change": 0.247816921
           }
         ],
         "byNetBooking": [
           {
-            "name": "FR",
-            "value": 914,
-            "change": 0.831663327
-          },
-          {
-            "name": "RoEU",
-            "value": 866,
-            "change": -0.395251397
-          },
-          {
             "name": "UK",
-            "value": 615,
-            "change": 0.302966102
+            "value": 829,
+            "change": 0.252265861
           },
           {
             "name": "PH",
-            "value": 566,
-            "change": 0.292237443
+            "value": 818,
+            "change": 0.3088
           },
           {
             "name": "RoW",
-            "value": 436,
-            "change": -0.262267343
+            "value": 611,
+            "change": -0.350690755
+          },
+          {
+            "name": "US",
+            "value": 376,
+            "change": -0.145454545
+          },
+          {
+            "name": "CH",
+            "value": 349,
+            "change": -0.203196347
           }
         ],
         "byActivitySession": [
           {
             "name": "JP",
-            "value": 462,
-            "change": 0.111057216
+            "value": 647,
+            "change": 0.075375984
           },
           {
             "name": "CN",
-            "value": 264,
-            "change": 0.307877039
+            "value": 372,
+            "change": 0.22551877
           },
           {
             "name": "VN",
-            "value": 153,
-            "change": 0.033785599
+            "value": 222,
+            "change": 0.035550935
           },
           {
-            "name": "KR",
-            "value": 118,
-            "change": -0.042404451
+            "name": "TH",
+            "value": 169,
+            "change": 0.244754113
           },
           {
             "name": "SG",
-            "value": 118,
-            "change": 0.054309021
+            "value": 167,
+            "change": 0.07685589
           }
         ]
       }
     },
     "dateRange": {
-      "start": "2026-11-09",
-      "end": "2026-11-15"
+      "start": "2026-11-16",
+      "end": "2026-11-22"
     },
     "vsMarket": [
-      "📌 Market top domestic: **Langkawi** · company: **VN**",
-      "📌 Market top outbound: **Osaka** · company: **VN**"
+      "📌 Market top domestic: **Genting Highlands** · company: **VN**",
+      "📌 Market top outbound: **Tokyo** · company: **VN**"
     ]
   },
-  "updatedAt": "2026-11-16T07:40:23.726Z"
+  "updatedAt": "2026-11-23T08:35:58.498Z"
 }
