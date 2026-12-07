@@ -7,34 +7,9 @@
   "topActivity": "Island hopping",
   "domestic": [
     {
-      "destination": "Genting Highlands",
+      "destination": "Cameron Highlands",
       "state": "Pahang",
-      "category": "theme park",
-      "peak": [
-        1,
-        2,
-        3,
-        5,
-        6,
-        7,
-        8,
-        11,
-        12
-      ],
-      "offpeak": [
-        4,
-        9,
-        10
-      ],
-      "score": 89,
-      "change": 17,
-      "volume": 89,
-      "reason": "Seasonal peak — popular theme park destination"
-    },
-    {
-      "destination": "Johor Bahru",
-      "state": "Johor",
-      "category": "city",
+      "category": "nature",
       "peak": [
         1,
         2,
@@ -50,10 +25,10 @@
         12
       ],
       "offpeak": [],
-      "score": 88,
-      "change": 30,
-      "volume": 88,
-      "reason": "Seasonal peak — popular city destination"
+      "score": 86,
+      "change": 17,
+      "volume": 86,
+      "reason": "Seasonal peak — popular nature destination"
     },
     {
       "destination": "Penang",
@@ -74,10 +49,59 @@
         12
       ],
       "offpeak": [],
-      "score": 83,
-      "change": 7,
-      "volume": 83,
+      "score": 85,
+      "change": 27,
+      "volume": 85,
       "reason": "Seasonal peak — popular city destination"
+    },
+    {
+      "destination": "Melaka",
+      "state": "Melaka",
+      "category": "heritage",
+      "peak": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "offpeak": [],
+      "score": 85,
+      "change": 31,
+      "volume": 85,
+      "reason": "Seasonal peak — popular heritage destination"
+    },
+    {
+      "destination": "Genting Highlands",
+      "state": "Pahang",
+      "category": "theme park",
+      "peak": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12
+      ],
+      "offpeak": [
+        4,
+        9,
+        10
+      ],
+      "score": 82,
+      "change": 26,
+      "volume": 82,
+      "reason": "Seasonal peak — popular theme park destination"
     },
     {
       "destination": "Langkawi",
@@ -98,15 +122,44 @@
         9,
         10
       ],
-      "score": 75,
-      "change": 13,
-      "volume": 75,
+      "score": 81,
+      "change": -5,
+      "volume": 81,
       "reason": "Seasonal peak — popular beach destination"
+    }
+  ],
+  "international": [
+    {
+      "destination": "Bali",
+      "country": "Indonesia",
+      "countryCode": "ID",
+      "category": "beach",
+      "peak": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "offpeak": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "score": 89,
+      "change": 21,
+      "volume": 89,
+      "reason": "Trending — popular beach destination"
     },
     {
-      "destination": "Cameron Highlands",
-      "state": "Pahang",
-      "category": "nature",
+      "destination": "Singapore",
+      "country": "Singapore",
+      "countryCode": "SG",
+      "category": "city",
       "peak": [
         1,
         2,
@@ -122,37 +175,9 @@
         12
       ],
       "offpeak": [],
-      "score": 73,
-      "change": -4,
-      "volume": 73,
-      "reason": "Seasonal peak — popular nature destination"
-    }
-  ],
-  "international": [
-    {
-      "destination": "Dubai",
-      "country": "UAE",
-      "countryCode": "AE",
-      "category": "city",
-      "peak": [
-        10,
-        11,
-        12,
-        1,
-        2,
-        3,
-        4
-      ],
-      "offpeak": [
-        5,
-        6,
-        7,
-        8,
-        9
-      ],
-      "score": 89,
-      "change": 21,
-      "volume": 89,
+      "score": 86,
+      "change": 10,
+      "volume": 86,
       "reason": "Trending — popular city destination"
     },
     {
@@ -176,66 +201,41 @@
         9,
         10
       ],
-      "score": 88,
-      "change": 0,
-      "volume": 88,
+      "score": 85,
+      "change": 5,
+      "volume": 85,
       "reason": "Trending — popular beach destination"
     },
     {
-      "destination": "Bangkok",
-      "country": "Thailand",
-      "countryCode": "TH",
+      "destination": "Dubai",
+      "country": "UAE",
+      "countryCode": "AE",
       "category": "city",
       "peak": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        11,
-        12
-      ],
-      "offpeak": [
-        6,
-        7,
-        8,
-        9,
-        10
-      ],
-      "score": 86,
-      "change": 12,
-      "volume": 86,
-      "reason": "Trending — popular city destination"
-    },
-    {
-      "destination": "Singapore",
-      "country": "Singapore",
-      "countryCode": "SG",
-      "category": "city",
-      "peak": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
         10,
         11,
-        12
+        12,
+        1,
+        2,
+        3,
+        4
       ],
-      "offpeak": [],
-      "score": 81,
-      "change": 0,
-      "volume": 81,
+      "offpeak": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "score": 80,
+      "change": 20,
+      "volume": 80,
       "reason": "Trending — popular city destination"
     },
     {
-      "destination": "Tokyo",
-      "country": "Japan",
-      "countryCode": "JP",
+      "destination": "Seoul",
+      "country": "South Korea",
+      "countryCode": "KR",
       "category": "city",
       "peak": [
         3,
@@ -253,9 +253,9 @@
         8,
         12
       ],
-      "score": 80,
-      "change": -8,
-      "volume": 80,
+      "score": 79,
+      "change": -5,
+      "volume": 79,
       "reason": "Trending — popular city destination"
     }
   ],
@@ -271,8 +271,8 @@
         12
       ],
       "score": 80,
-      "change": 15,
-      "volume": 55
+      "change": 26,
+      "volume": 65
     },
     {
       "name": "Penang food walk",
@@ -292,7 +292,7 @@
         12
       ],
       "score": 80,
-      "change": 37,
+      "change": 24,
       "volume": 69
     },
     {
@@ -313,8 +313,8 @@
         12
       ],
       "score": 80,
-      "change": 34,
-      "volume": 57
+      "change": 25,
+      "volume": 56
     }
   ],
   "internationalActivities": [
@@ -333,8 +333,8 @@
         12
       ],
       "score": 80,
-      "change": 38,
-      "volume": 67
+      "change": 12,
+      "volume": 63
     },
     {
       "name": "Phi Phi Island day trip",
@@ -348,8 +348,8 @@
         4
       ],
       "score": 80,
-      "change": 14,
-      "volume": 56
+      "change": 42,
+      "volume": 60
     },
     {
       "name": "Tokyo DisneySea",
@@ -363,8 +363,8 @@
         11
       ],
       "score": 80,
-      "change": 19,
-      "volume": 82
+      "change": 14,
+      "volume": 73
     }
   ],
   "domCategories": {
@@ -410,7 +410,7 @@
     }
   ],
   "dataSource": "calendar",
-  "weekLabel": "23 Nov 2026 – 29 Nov 2026",
+  "weekLabel": "30 Nov 2026 – 6 Dec 2026",
   "upcomingEvents": [
     {
       "name": "Year-end break",
@@ -418,16 +418,16 @@
       "end": "2026-12-31",
       "group": "B",
       "kind": "school_break",
-      "daysAway": 5
+      "daysAway": 0
     },
     {
       "name": "Hari Krismas",
       "date": "2026-12-25",
       "season": "christmas",
       "kind": "public_holiday",
-      "daysAway": 25
+      "daysAway": 18
     }
   ],
   "companyData": null,
-  "updatedAt": "2026-11-30T09:27:25.696Z"
+  "updatedAt": "2026-12-07T09:26:18.157Z"
 }
