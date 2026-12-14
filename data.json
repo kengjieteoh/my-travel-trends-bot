@@ -1,8 +1,8 @@
 {
-  "summary": "Malaysian travel searches are steady, with a healthy mix of domestic leisure trips and international explorations. Beach destinations and city breaks remain the most popular choices.",
-  "domesticShare": 36,
-  "internationalShare": 64,
-  "topKeyword": "budget flight",
+  "summary": "Malaysians are actively searching for school holiday destinations, with family-friendly beaches and theme parks topping the list. Both domestic and international bookings are surging as families plan the break.",
+  "domesticShare": 42,
+  "internationalShare": 58,
+  "topKeyword": "school holiday package",
   "topAttraction": "Universal Studios Singapore",
   "topActivity": "Island hopping",
   "domestic": [
@@ -25,14 +25,14 @@
         12
       ],
       "offpeak": [],
-      "score": 86,
+      "score": 108,
       "change": 17,
-      "volume": 86,
-      "reason": "Seasonal peak — popular nature destination"
+      "volume": 108,
+      "reason": "School holiday family travel — popular nature destination"
     },
     {
-      "destination": "Penang",
-      "state": "Penang",
+      "destination": "Johor Bahru",
+      "state": "Johor",
       "category": "city",
       "peak": [
         1,
@@ -49,34 +49,10 @@
         12
       ],
       "offpeak": [],
-      "score": 85,
-      "change": 27,
-      "volume": 85,
-      "reason": "Seasonal peak — popular city destination"
-    },
-    {
-      "destination": "Melaka",
-      "state": "Melaka",
-      "category": "heritage",
-      "peak": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "offpeak": [],
-      "score": 85,
-      "change": 31,
-      "volume": 85,
-      "reason": "Seasonal peak — popular heritage destination"
+      "score": 105,
+      "change": 36,
+      "volume": 105,
+      "reason": "School holiday family travel — popular city destination"
     },
     {
       "destination": "Genting Highlands",
@@ -98,67 +74,14 @@
         9,
         10
       ],
-      "score": 82,
-      "change": 26,
-      "volume": 82,
-      "reason": "Seasonal peak — popular theme park destination"
+      "score": 101,
+      "change": 40,
+      "volume": 101,
+      "reason": "School holiday family travel — popular theme park destination"
     },
     {
-      "destination": "Langkawi",
-      "state": "Kedah",
-      "category": "beach",
-      "peak": [
-        1,
-        2,
-        3,
-        11,
-        12
-      ],
-      "offpeak": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10
-      ],
-      "score": 81,
-      "change": -5,
-      "volume": 81,
-      "reason": "Seasonal peak — popular beach destination"
-    }
-  ],
-  "international": [
-    {
-      "destination": "Bali",
-      "country": "Indonesia",
-      "countryCode": "ID",
-      "category": "beach",
-      "peak": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "offpeak": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "score": 89,
-      "change": 21,
-      "volume": 89,
-      "reason": "Trending — popular beach destination"
-    },
-    {
-      "destination": "Singapore",
-      "country": "Singapore",
-      "countryCode": "SG",
+      "destination": "Penang",
+      "state": "Penang",
       "category": "city",
       "peak": [
         1,
@@ -175,36 +98,62 @@
         12
       ],
       "offpeak": [],
-      "score": 86,
-      "change": 10,
-      "volume": 86,
-      "reason": "Trending — popular city destination"
+      "score": 100,
+      "change": 27,
+      "volume": 100,
+      "reason": "School holiday family travel — popular city destination"
     },
     {
-      "destination": "Phuket",
-      "country": "Thailand",
-      "countryCode": "TH",
-      "category": "beach",
+      "destination": "Melaka",
+      "state": "Melaka",
+      "category": "heritage",
       "peak": [
-        11,
-        12,
         1,
         2,
         3,
-        4
-      ],
-      "offpeak": [
+        4,
         5,
         6,
         7,
         8,
         9,
-        10
+        10,
+        11,
+        12
       ],
-      "score": 85,
-      "change": 5,
-      "volume": 85,
-      "reason": "Trending — popular beach destination"
+      "offpeak": [],
+      "score": 97,
+      "change": -3,
+      "volume": 97,
+      "reason": "School holiday family travel — popular heritage destination"
+    }
+  ],
+  "international": [
+    {
+      "destination": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "countryCode": "VN",
+      "category": "city",
+      "peak": [
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "offpeak": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "score": 109,
+      "change": 41,
+      "volume": 109,
+      "reason": "Holiday season demand — popular city destination"
     },
     {
       "destination": "Dubai",
@@ -227,36 +176,87 @@
         8,
         9
       ],
-      "score": 80,
-      "change": 20,
-      "volume": 80,
-      "reason": "Trending — popular city destination"
+      "score": 107,
+      "change": 38,
+      "volume": 107,
+      "reason": "Holiday season demand — popular city destination"
     },
     {
-      "destination": "Seoul",
-      "country": "South Korea",
-      "countryCode": "KR",
-      "category": "city",
+      "destination": "Bali",
+      "country": "Indonesia",
+      "countryCode": "ID",
+      "category": "beach",
       "peak": [
-        3,
-        4,
-        5,
+        6,
+        7,
+        8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "offpeak": [
         1,
         2,
+        3,
+        4,
+        5
+      ],
+      "score": 105,
+      "change": 24,
+      "volume": 105,
+      "reason": "Holiday season demand — popular beach destination"
+    },
+    {
+      "destination": "Singapore",
+      "country": "Singapore",
+      "countryCode": "SG",
+      "category": "city",
+      "peak": [
+        1,
+        2,
+        3,
+        4,
+        5,
         6,
         7,
         8,
+        9,
+        10,
+        11,
         12
       ],
-      "score": 79,
-      "change": -5,
-      "volume": 79,
-      "reason": "Trending — popular city destination"
+      "offpeak": [],
+      "score": 105,
+      "change": 33,
+      "volume": 105,
+      "reason": "Holiday season demand — popular city destination"
+    },
+    {
+      "destination": "Phuket",
+      "country": "Thailand",
+      "countryCode": "TH",
+      "category": "beach",
+      "peak": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "offpeak": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "score": 102,
+      "change": -3,
+      "volume": 102,
+      "reason": "Holiday season demand — popular beach destination"
     }
   ],
   "domesticActivities": [
@@ -271,8 +271,8 @@
         12
       ],
       "score": 80,
-      "change": 26,
-      "volume": 65
+      "change": 32,
+      "volume": 60
     },
     {
       "name": "Penang food walk",
@@ -292,8 +292,8 @@
         12
       ],
       "score": 80,
-      "change": 24,
-      "volume": 69
+      "change": 18,
+      "volume": 85
     },
     {
       "name": "Firefly river cruise",
@@ -313,8 +313,8 @@
         12
       ],
       "score": 80,
-      "change": 25,
-      "volume": 56
+      "change": 26,
+      "volume": 67
     }
   ],
   "internationalActivities": [
@@ -333,8 +333,8 @@
         12
       ],
       "score": 80,
-      "change": 12,
-      "volume": 63
+      "change": 35,
+      "volume": 78
     },
     {
       "name": "Phi Phi Island day trip",
@@ -348,23 +348,23 @@
         4
       ],
       "score": 80,
-      "change": 42,
-      "volume": 60
+      "change": 40,
+      "volume": 84
     },
     {
-      "name": "Tokyo DisneySea",
-      "location": "Tokyo, Japan",
+      "name": "Burj Khalifa visit",
+      "location": "Dubai, UAE",
       "peak": [
-        3,
-        4,
-        5,
-        9,
         10,
-        11
+        11,
+        12,
+        1,
+        2,
+        3
       ],
       "score": 80,
-      "change": 14,
-      "volume": 73
+      "change": 41,
+      "volume": 80
     }
   ],
   "domCategories": {
@@ -380,14 +380,14 @@
     "Theme Park": 22
   },
   "hotKeywords": [
-    "budget flight",
-    "travel deals",
-    "weekend getaway",
-    "hotel promo",
-    "AirAsia sale",
-    "family package",
-    "beach resort",
-    "halal travel"
+    "school holiday package",
+    "family trip",
+    "theme park",
+    "beach holiday",
+    "island hopping",
+    "kids activities",
+    "budget family travel",
+    "resort booking"
   ],
   "liveInsights": [
     {
@@ -410,7 +410,7 @@
     }
   ],
   "dataSource": "calendar",
-  "weekLabel": "30 Nov 2026 – 6 Dec 2026",
+  "weekLabel": "7 Dec 2026 – 13 Dec 2026",
   "upcomingEvents": [
     {
       "name": "Year-end break",
@@ -425,9 +425,9 @@
       "date": "2026-12-25",
       "season": "christmas",
       "kind": "public_holiday",
-      "daysAway": 18
+      "daysAway": 10
     }
   ],
   "companyData": null,
-  "updatedAt": "2026-12-07T09:26:18.157Z"
+  "updatedAt": "2026-12-14T15:15:07.595Z"
 }
